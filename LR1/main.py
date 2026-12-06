@@ -13,7 +13,7 @@ from docx.oxml import OxmlElement
 
 
 # ----------------------------- ИСХОДНЫЕ ДАННЫЕ -----------------------------
-VARIANT = 1                      # <-- номер варианта
+VARIANT = 8                      # <-- номер варианта
 R3 = 6371.0                      # км
 G3 = 3.86e5                      # км^3/с^2
 ALPHA_DEG = 10.0                 # град
@@ -33,6 +33,7 @@ R_t = -R3 * math.sin(alpha) + math.sqrt(
 
 beta = math.acos(R_t * math.cos(alpha) / r_orb) - alpha
 beta_max = math.acos(R3 / r_orb)
+print(R3, r_orb)
 
 R_ob = R3 * beta_max
 T_C = 2.0 * beta / Omega
